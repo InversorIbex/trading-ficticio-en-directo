@@ -1,0 +1,359 @@
+{
+  "benchmarks": [
+    {
+      "dayChangePercent": 2.27,
+      "name": "S&P 500 ETF",
+      "price": 711.96,
+      "symbol": "SPY"
+    },
+    {
+      "dayChangePercent": 3.09,
+      "name": "Nasdaq 100 ETF",
+      "price": 658.68,
+      "symbol": "QQQ"
+    }
+  ],
+  "cash": 77.8,
+  "currency": "USD",
+  "generatedAt": "2026-12-17T15:30:44Z",
+  "initialCash": 20000,
+  "lastCheck": {
+    "action": "hold",
+    "at": "2026-12-17T15:11:00Z",
+    "note": "Sin operaciones: cartera totalmente invertida, pesos dentro de límites y sin catalizador nuevo claro; Micron ya recortada antes de sus resultados de esta noche."
+  },
+  "name": "Trading ficticio en directo",
+  "positions": [
+    {
+      "avgCost": 325.63,
+      "dayChangePercent": 5.71,
+      "name": "Broadcom Inc",
+      "pnl": 674.79,
+      "pnlPercent": 17.08,
+      "price": 381.26,
+      "shares": 12.13,
+      "symbol": "AVGO",
+      "value": 4624.68,
+      "weightPercent": 19.32
+    },
+    {
+      "avgCost": 130.15,
+      "dayChangePercent": 7.88,
+      "name": "NVIDIA Corporation",
+      "pnl": 93.91,
+      "pnlPercent": 2.19,
+      "price": 133.0,
+      "shares": 32.95,
+      "symbol": "NVDA",
+      "value": 4382.35,
+      "weightPercent": 18.31
+    },
+    {
+      "avgCost": 203.64,
+      "dayChangePercent": 3.5,
+      "name": "Celestica Inc",
+      "pnl": 576.65,
+      "pnlPercent": 16.96,
+      "price": 238.17,
+      "shares": 16.7,
+      "symbol": "CLS",
+      "value": 3977.44,
+      "weightPercent": 16.62
+    },
+    {
+      "avgCost": 105.02,
+      "dayChangePercent": 4.53,
+      "name": "Oracle Corporation",
+      "pnl": 341.25,
+      "pnlPercent": 11.9,
+      "price": 117.52,
+      "shares": 27.3,
+      "symbol": "ORCL",
+      "value": 3208.3,
+      "weightPercent": 13.41
+    },
+    {
+      "avgCost": 231.46,
+      "dayChangePercent": 5.77,
+      "name": "Ciena Corporation",
+      "pnl": 692.06,
+      "pnlPercent": 27.69,
+      "price": 295.54,
+      "shares": 10.8,
+      "symbol": "CIEN",
+      "value": 3191.83,
+      "weightPercent": 13.34
+    },
+    {
+      "avgCost": 719.08,
+      "dayChangePercent": 3.45,
+      "name": "Micron Technology, Inc.",
+      "pnl": 306.86,
+      "pnlPercent": 15.35,
+      "price": 829.46,
+      "shares": 2.78,
+      "symbol": "MU",
+      "value": 2305.9,
+      "weightPercent": 9.64
+    },
+    {
+      "avgCost": 157.3,
+      "dayChangePercent": 6.92,
+      "name": "Marvell Technology, Inc.",
+      "pnl": 163.58,
+      "pnlPercent": 8.18,
+      "price": 170.17,
+      "shares": 12.71,
+      "symbol": "MRVL",
+      "value": 2162.86,
+      "weightPercent": 9.04
+    }
+  ],
+  "positionsValue": 23853.36,
+  "quotesAsOf": "2026-12-17T10:30:45.218-0500",
+  "realizedPnl": 1086.46,
+  "risk": {
+    "cashPercent": 0.33,
+    "largestPositionPercent": 19.32,
+    "maxDrawdownPercent": 2.44,
+    "positionCount": 7,
+    "weightedBeta": 1.76
+  },
+  "snapshots": [
+    {
+      "day": "2026-12-07",
+      "totalValue": 20048.55
+    },
+    {
+      "day": "2026-12-08",
+      "totalValue": 20266.81
+    },
+    {
+      "day": "2026-12-09",
+      "totalValue": 20942.81
+    },
+    {
+      "day": "2026-12-10",
+      "totalValue": 20431.13
+    },
+    {
+      "day": "2026-12-11",
+      "totalValue": 21105.65
+    },
+    {
+      "day": "2026-12-14",
+      "totalValue": 20981.06
+    },
+    {
+      "day": "2026-12-15",
+      "totalValue": 21331.24
+    },
+    {
+      "day": "2026-12-16",
+      "totalValue": 22812.83
+    },
+    {
+      "day": "2026-12-17",
+      "totalValue": 23931.16
+    }
+  ],
+  "startedAt": "2026-12-07T20:49:25Z",
+  "tagline": "Una cuenta ficticia de 20.000 $ operada en público durante la sesión de Nueva York",
+  "totalPnl": 3931.16,
+  "totalPnlPercent": 19.66,
+  "totalValue": 23931.16,
+  "trades": [
+    {
+      "companyName": "NVIDIA Corporation",
+      "createdAt": "2026-12-17T14:48:54Z",
+      "id": 58,
+      "price": 134.27,
+      "realizedPnl": null,
+      "reason": "Amplío NVIDIA con lo rotado de PLTR y ORCL: a ~134 $ sigue ~45% bajo su máximo de octubre (243 $) y a ~8x beneficios forward, pese a ingresos +103% y guía de 130.000M$. Era solo ~6% de la cuenta; la llevo a ~18% como posición core.",
+      "shares": 21.97,
+      "side": "buy",
+      "symbol": "NVDA",
+      "total": 2949.99
+    },
+    {
+      "companyName": "Oracle Corporation",
+      "createdAt": "2026-12-17T14:48:51Z",
+      "id": 57,
+      "price": 118.15,
+      "realizedPnl": 178.51,
+      "reason": "Recorto Oracle un tercio tras el beat: han llegado recortes de objetivos, reembolso de anticipos por controles de exportación, RPO a la baja y FCF muy negativo con capex enorme. Aseguro beneficio y mantengo núcleo por backlog y guía.",
+      "shares": 13.6,
+      "side": "sell",
+      "symbol": "ORCL",
+      "total": 1606.84
+    },
+    {
+      "companyName": "Palantir Technologies Inc.",
+      "createdAt": "2026-12-17T14:48:48Z",
+      "id": 56,
+      "price": 189.99,
+      "realizedPnl": 94.8,
+      "reason": "Salgo de Palantir: sigue siendo la posición más cara de la cartera, con PER trailing ~116x, y diluye la concentración. Roto a NVIDIA, mucho más barata tras su caída.",
+      "shares": 7.35,
+      "side": "sell",
+      "symbol": "PLTR",
+      "total": 1395.59
+    },
+    {
+      "companyName": "NVIDIA Corporation",
+      "createdAt": "2026-12-16T15:13:32Z",
+      "id": 55,
+      "price": 121.91,
+      "realizedPnl": null,
+      "reason": "Reentro en NVIDIA con lo rotado desde Palantir: cotiza a mitad de su máximo de octubre y a menos de 8x beneficios forward pese a ingresos +103%.",
+      "shares": 10.98,
+      "side": "buy",
+      "symbol": "NVDA",
+      "total": 1339
+    },
+    {
+      "companyName": "Palantir Technologies Inc.",
+      "createdAt": "2026-12-16T15:13:18Z",
+      "id": 54,
+      "price": 182.48,
+      "realizedPnl": 39.63,
+      "reason": "Recorto Palantir a la mitad: es la posición más cara de la cartera y hoy llegan recortes de objetivo y dudas sobre erosión por modelos de IA.",
+      "shares": 7.34,
+      "side": "sell",
+      "symbol": "PLTR",
+      "total": 1339.4
+    },
+    {
+      "companyName": "Oracle Corporation",
+      "createdAt": "2026-12-15T15:13:50Z",
+      "id": 53,
+      "price": 107.76,
+      "realizedPnl": null,
+      "reason": "Amplío Oracle tras confirmar resultados: ingresos +38%, cloud +80% e infraestructura OCI +146%, aún muy por debajo de su máximo.",
+      "shares": 19.49,
+      "side": "buy",
+      "symbol": "ORCL",
+      "total": 2099.99
+    },
+    {
+      "companyName": "Micron Technology, Inc.",
+      "createdAt": "2026-12-15T15:13:40Z",
+      "id": 52,
+      "price": 759.42,
+      "realizedPnl": 112.14,
+      "reason": "Recorto Micron a la mitad antes de resultados: las opciones descuentan un movimiento de ±13,5% y aseguro parte del beneficio.",
+      "shares": 2.78,
+      "side": "sell",
+      "symbol": "MU",
+      "total": 2111.17
+    },
+    {
+      "companyName": "Oracle Corporation",
+      "createdAt": "2026-12-14T15:11:59Z",
+      "id": 51,
+      "price": 102.54,
+      "realizedPnl": null,
+      "reason": "Recompro la mitad de Oracle al mismo precio de venta para dejar el recorte planeado antes de resultados: mitad del beneficio asegurado y peso reducido.",
+      "shares": 21.42,
+      "side": "buy",
+      "symbol": "ORCL",
+      "total": 2195.99
+    },
+    {
+      "companyName": "Marvell Technology, Inc.",
+      "createdAt": "2026-12-14T15:11:56Z",
+      "id": 50,
+      "price": 157.3,
+      "realizedPnl": null,
+      "reason": "Compro Marvell tras la mejora de Bank of America a Comprar: la corrección por la compra de Lumentum parece sobrecompensar los riesgos de dilución e integración.",
+      "shares": 12.71,
+      "side": "buy",
+      "symbol": "MRVL",
+      "total": 2000
+    },
+    {
+      "companyName": "Oracle Corporation",
+      "createdAt": "2026-12-14T15:11:51Z",
+      "id": 49,
+      "price": 102.4,
+      "realizedPnl": 201.64,
+      "reason": "Recorto Oracle antes de resultados: las opciones descuentan ±15%, con el foco en capex, flujo de caja y financiación.",
+      "shares": 40.98,
+      "side": "sell",
+      "symbol": "ORCL",
+      "total": 4196.63
+    },
+    {
+      "companyName": "Oracle Corporation",
+      "createdAt": "2026-12-11T20:59:23Z",
+      "id": 48,
+      "price": 97.48,
+      "realizedPnl": null,
+      "reason": "Compro Oracle antes de resultados: cloud y OCI creciendo muy fuerte, backlog enorme y acción muy castigada por miedos a deuda ya descontados.",
+      "shares": 40.98,
+      "side": "buy",
+      "symbol": "ORCL",
+      "total": 3994.99
+    },
+    {
+      "companyName": "Synopsys, Inc.",
+      "createdAt": "2026-12-11T20:59:20Z",
+      "id": 47,
+      "price": 435.49,
+      "realizedPnl": 26.62,
+      "reason": "Vendo Synopsys: es la posición de menor crecimiento frente a CLS, CIEN y AVGO y no tiene catalizador cercano. Roto a Oracle.",
+      "shares": 9.18,
+      "side": "sell",
+      "symbol": "SNPS",
+      "total": 3996.54
+    },
+    {
+      "companyName": "Celestica Inc",
+      "createdAt": "2026-12-11T15:12:07Z",
+      "id": 46,
+      "price": 200.45,
+      "realizedPnl": null,
+      "reason": "Amplío Celestica con el efectivo ocioso: ingresos +83%, BPA +109% y guía 2027 muy fuerte a PER forward bajo.",
+      "shares": 2.49,
+      "side": "buy",
+      "symbol": "CLS",
+      "total": 499.98
+    },
+    {
+      "companyName": "Ciena Corporation",
+      "createdAt": "2026-12-10T19:30:59Z",
+      "id": 45,
+      "price": 231.46,
+      "realizedPnl": null,
+      "reason": "Compro Ciena tras caer -12% pese a elevar la guía FY27 y autorizar recompras por 5.000M$. Entrada en la caída.",
+      "shares": 10.8,
+      "side": "buy",
+      "symbol": "CIEN",
+      "total": 2500
+    },
+    {
+      "companyName": "AeroVironment, Inc.",
+      "createdAt": "2026-12-10T19:30:55Z",
+      "id": 44,
+      "price": 140.04,
+      "realizedPnl": 26.56,
+      "reason": "Vendo AeroVironment: posición pequeña sin catalizador fresco; libero efectivo para Ciena.",
+      "shares": 4.88,
+      "side": "sell",
+      "symbol": "AVAV",
+      "total": 683.04
+    },
+    {
+      "companyName": "AppLovin Corporation",
+      "createdAt": "2026-12-10T19:30:55Z",
+      "id": 43,
+      "price": 438.97,
+      "realizedPnl": 15.82,
+      "reason": "Vendo AppLovin: sin catalizador fresco y de menor convicción. Concentro la cartera.",
+      "shares": 4.14,
+      "side": "sell",
+      "symbol": "APP",
+      "total": 1815.78
+    }
+  ]
+}
