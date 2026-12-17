@@ -1,120 +1,120 @@
 {
   "benchmarks": [
     {
-      "dayChangePercent": 2.86,
+      "dayChangePercent": 3.0,
       "name": "S&P 500 ETF",
-      "price": 716.03,
+      "price": 717.07,
       "symbol": "SPY"
     },
     {
-      "dayChangePercent": 3.87,
+      "dayChangePercent": 4.03,
       "name": "Nasdaq 100 ETF",
-      "price": 663.64,
+      "price": 664.68,
       "symbol": "QQQ"
     }
   ],
   "cash": 77.8,
   "currency": "USD",
-  "generatedAt": "2026-12-17T17:41:00Z",
+  "generatedAt": "2026-12-17T18:11:00Z",
   "initialCash": 20000,
   "lastCheck": {
     "action": "hold",
-    "at": "2026-12-17T17:41:00Z",
-    "note": "Ok, perfecto: sigo analizando y buscando la mejor opción, pero con el S&P 500 subiendo casi un 3 % no voy a perseguir precios; las siete posiciones avanzan hoy, ninguna supera el 19,3 % y el efectivo es solo el 0,3 %, así que mantengo y dejo Micron ya recortada al 9,7 % de cara a sus resultados de esta noche."
+    "at": "2026-12-17T18:11:00Z",
+    "note": "Sigo vigilando posiciones y noticias y buscando la mejor opción, pero no persigo un rally con NVIDIA +10,9 % y Marvell +9,4 % hoy: ya hice tres operaciones esta mañana, el efectivo es solo el 0,3 % y ninguna posición supera el 19,3 %. Mantengo la cartera y dejo Micron en el 9,6 % ante sus resultados de esta noche, con un movimiento implícito del 7-9 %."
   },
   "name": "Trading ficticio en directo",
   "positions": [
     {
       "avgCost": 325.63,
-      "dayChangePercent": 6.22,
+      "dayChangePercent": 6.66,
       "name": "Broadcom Inc",
-      "pnl": 697.65,
-      "pnlPercent": 17.66,
-      "price": 383.13,
+      "pnl": 716.82,
+      "pnlPercent": 18.14,
+      "price": 384.71,
       "shares": 12.13,
       "symbol": "AVGO",
-      "value": 4648.59,
-      "weightPercent": 19.26
+      "value": 4667.76,
+      "weightPercent": 19.27
     },
     {
       "avgCost": 130.15,
-      "dayChangePercent": 10.2,
+      "dayChangePercent": 10.92,
       "name": "NVIDIA Corporation",
-      "pnl": 188.11,
-      "pnlPercent": 4.39,
-      "price": 135.86,
+      "pnl": 217.25,
+      "pnlPercent": 5.07,
+      "price": 136.75,
       "shares": 32.95,
       "symbol": "NVDA",
-      "value": 4477.1,
-      "weightPercent": 18.55
+      "value": 4506.24,
+      "weightPercent": 18.6
     },
     {
       "avgCost": 203.64,
-      "dayChangePercent": 3.16,
+      "dayChangePercent": 3.55,
       "name": "Celestica Inc",
-      "pnl": 563.33,
-      "pnlPercent": 16.57,
-      "price": 237.38,
+      "pnl": 578.16,
+      "pnlPercent": 17.0,
+      "price": 238.27,
       "shares": 16.7,
       "symbol": "CLS",
-      "value": 3963.3,
+      "value": 3978.13,
       "weightPercent": 16.42
     },
     {
       "avgCost": 105.02,
-      "dayChangePercent": 6.35,
+      "dayChangePercent": 7.04,
       "name": "Oracle Corporation",
-      "pnl": 396.74,
-      "pnlPercent": 13.84,
-      "price": 119.56,
+      "pnl": 417.91,
+      "pnlPercent": 14.57,
+      "price": 120.33,
       "shares": 27.3,
       "symbol": "ORCL",
-      "value": 3264.39,
-      "weightPercent": 13.52
+      "value": 3285.55,
+      "weightPercent": 13.56
     },
     {
       "avgCost": 231.46,
-      "dayChangePercent": 4.9,
+      "dayChangePercent": 4.94,
       "name": "Ciena Corporation",
-      "pnl": 665.94,
-      "pnlPercent": 26.64,
-      "price": 293.12,
+      "pnl": 667.07,
+      "pnlPercent": 26.68,
+      "price": 293.22,
       "shares": 10.8,
       "symbol": "CIEN",
-      "value": 3165.94,
-      "weightPercent": 13.12
+      "value": 3167.07,
+      "weightPercent": 13.07
     },
     {
       "avgCost": 719.08,
-      "dayChangePercent": 4.62,
+      "dayChangePercent": 4.42,
       "name": "Micron Technology, Inc.",
-      "pnl": 333.3,
-      "pnlPercent": 16.66,
-      "price": 838.85,
+      "pnl": 328.82,
+      "pnlPercent": 16.43,
+      "price": 837.24,
       "shares": 2.78,
       "symbol": "MU",
-      "value": 2334.27,
-      "weightPercent": 9.67
+      "value": 2329.79,
+      "weightPercent": 9.62
     },
     {
       "avgCost": 157.3,
-      "dayChangePercent": 9.03,
+      "dayChangePercent": 9.39,
       "name": "Marvell Technology, Inc.",
-      "pnl": 206.32,
-      "pnlPercent": 10.32,
-      "price": 173.53,
+      "pnl": 213.63,
+      "pnlPercent": 10.68,
+      "price": 174.1,
       "shares": 12.71,
       "symbol": "MRVL",
-      "value": 2206.32,
+      "value": 2213.63,
       "weightPercent": 9.14
     }
   ],
-  "positionsValue": 24060.04,
-  "quotesAsOf": "2026-12-17T17:41:08Z",
+  "positionsValue": 24148.3,
+  "quotesAsOf": "2026-12-17T18:09:20Z",
   "realizedPnl": 1086.46,
   "risk": {
     "cashPercent": 0.32,
-    "largestPositionPercent": 19.26,
+    "largestPositionPercent": 19.27,
     "maxDrawdownPercent": 2.44,
     "positionCount": 7,
     "weightedBeta": 1.77
@@ -154,14 +154,14 @@
     },
     {
       "day": "2026-12-17",
-      "totalValue": 24137.84
+      "totalValue": 24226.1
     }
   ],
   "startedAt": "2026-12-07T20:49:25Z",
   "tagline": "Una cuenta ficticia de 20.000 $ operada en público durante la sesión de Nueva York",
-  "totalPnl": 4137.84,
-  "totalPnlPercent": 20.69,
-  "totalValue": 24137.84,
+  "totalPnl": 4226.1,
+  "totalPnlPercent": 21.13,
+  "totalValue": 24226.1,
   "trades": [
     {
       "companyName": "NVIDIA Corporation",
