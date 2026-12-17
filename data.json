@@ -1,120 +1,120 @@
 {
   "benchmarks": [
     {
-      "dayChangePercent": 2.69,
+      "dayChangePercent": 2.87,
       "name": "S&P 500 ETF",
-      "price": 714.85,
+      "price": 716.15,
       "symbol": "SPY"
     },
     {
-      "dayChangePercent": 3.66,
+      "dayChangePercent": 3.87,
       "name": "Nasdaq 100 ETF",
-      "price": 662.35,
+      "price": 663.68,
       "symbol": "QQQ"
     }
   ],
   "cash": 77.8,
   "currency": "USD",
-  "generatedAt": "2026-12-17T16:41:00Z",
+  "generatedAt": "2026-12-17T17:11:00Z",
   "initialCash": 20000,
   "lastCheck": {
     "action": "hold",
-    "at": "2026-12-17T16:41:00Z",
-    "note": "Ok, perfecto: sigo vigilando el rally y buscando una entrada mejor; NVIDIA ya sube un 9,8 % hoy tras la compra de esta mañana y, sin noticia nueva que cambie la tesis, prefiero no perseguir precios con Micron presentando resultados esta noche (pesa un 9,6 %)."
+    "at": "2026-12-17T17:11:00Z",
+    "note": "Sigo analizando y buscando la mejor opción: las siete posiciones suben hoy (NVIDIA +10,4 % tras la compra de esta mañana) y los pesos están en límites —máximo Broadcom 19,2 %, efectivo 0,3 %—, así que sin un catalizador nuevo no roto; Micron ya está recortada al 9,7 % antes de sus resultados de esta noche."
   },
   "name": "Trading ficticio en directo",
   "positions": [
     {
       "avgCost": 325.63,
-      "dayChangePercent": 5.15,
+      "dayChangePercent": 5.69,
       "name": "Broadcom Inc",
-      "pnl": 650.45,
-      "pnlPercent": 16.46,
-      "price": 379.24,
+      "pnl": 674.48,
+      "pnlPercent": 17.07,
+      "price": 381.22,
       "shares": 12.13,
       "symbol": "AVGO",
-      "value": 4601.39,
-      "weightPercent": 19.08
+      "value": 4625.42,
+      "weightPercent": 19.15
     },
     {
       "avgCost": 130.15,
-      "dayChangePercent": 9.78,
+      "dayChangePercent": 10.44,
       "name": "NVIDIA Corporation",
-      "pnl": 170.95,
-      "pnlPercent": 3.99,
-      "price": 135.34,
+      "pnl": 197.81,
+      "pnlPercent": 4.61,
+      "price": 136.16,
       "shares": 32.95,
       "symbol": "NVDA",
-      "value": 4459.94,
-      "weightPercent": 18.5
+      "value": 4486.8,
+      "weightPercent": 18.58
     },
     {
       "avgCost": 203.64,
-      "dayChangePercent": 4.1,
+      "dayChangePercent": 3.6,
       "name": "Celestica Inc",
-      "pnl": 599.56,
-      "pnlPercent": 17.63,
-      "price": 239.55,
+      "pnl": 580.27,
+      "pnlPercent": 17.07,
+      "price": 238.4,
       "shares": 16.7,
       "symbol": "CLS",
-      "value": 3999.53,
-      "weightPercent": 16.59
+      "value": 3980.24,
+      "weightPercent": 16.48
     },
     {
       "avgCost": 105.02,
-      "dayChangePercent": 6.22,
+      "dayChangePercent": 5.83,
       "name": "Oracle Corporation",
-      "pnl": 392.79,
-      "pnlPercent": 13.7,
-      "price": 119.41,
+      "pnl": 381.03,
+      "pnlPercent": 13.29,
+      "price": 118.98,
       "shares": 27.3,
       "symbol": "ORCL",
-      "value": 3260.43,
-      "weightPercent": 13.52
+      "value": 3248.68,
+      "weightPercent": 13.45
     },
     {
       "avgCost": 231.46,
-      "dayChangePercent": 5.99,
+      "dayChangePercent": 5.39,
       "name": "Ciena Corporation",
-      "pnl": 698.72,
-      "pnlPercent": 27.95,
-      "price": 296.15,
+      "pnl": 680.73,
+      "pnlPercent": 27.23,
+      "price": 294.49,
       "shares": 10.8,
       "symbol": "CIEN",
-      "value": 3198.72,
-      "weightPercent": 13.27
+      "value": 3180.73,
+      "weightPercent": 13.17
     },
     {
       "avgCost": 719.08,
-      "dayChangePercent": 4.2,
+      "dayChangePercent": 4.96,
       "name": "Micron Technology, Inc.",
-      "pnl": 323.81,
-      "pnlPercent": 16.18,
-      "price": 835.44,
+      "pnl": 340.91,
+      "pnlPercent": 17.04,
+      "price": 841.59,
       "shares": 2.78,
       "symbol": "MU",
-      "value": 2324.78,
-      "weightPercent": 9.64
+      "value": 2341.88,
+      "weightPercent": 9.7
     },
     {
       "avgCost": 157.3,
-      "dayChangePercent": 8.15,
+      "dayChangePercent": 9.05,
       "name": "Marvell Technology, Inc.",
-      "pnl": 188.45,
-      "pnlPercent": 9.42,
-      "price": 172.12,
+      "pnl": 206.64,
+      "pnlPercent": 10.33,
+      "price": 173.55,
       "shares": 12.71,
       "symbol": "MRVL",
-      "value": 2188.45,
-      "weightPercent": 9.08
+      "value": 2206.64,
+      "weightPercent": 9.14
     }
   ],
-  "positionsValue": 24033.38,
-  "quotesAsOf": "2026-12-17T16:41:07Z",
+  "positionsValue": 24070.52,
+  "quotesAsOf": "2026-12-17T17:11:07Z",
   "realizedPnl": 1086.46,
   "risk": {
     "cashPercent": 0.32,
-    "largestPositionPercent": 19.08,
+    "largestPositionPercent": 19.15,
     "maxDrawdownPercent": 2.44,
     "positionCount": 7,
     "weightedBeta": 1.77
@@ -154,14 +154,14 @@
     },
     {
       "day": "2026-12-17",
-      "totalValue": 24111.18
+      "totalValue": 24148.32
     }
   ],
   "startedAt": "2026-12-07T20:49:25Z",
   "tagline": "Una cuenta ficticia de 20.000 $ operada en público durante la sesión de Nueva York",
-  "totalPnl": 4111.18,
-  "totalPnlPercent": 20.56,
-  "totalValue": 24111.18,
+  "totalPnl": 4148.32,
+  "totalPnlPercent": 20.74,
+  "totalValue": 24148.32,
   "trades": [
     {
       "companyName": "NVIDIA Corporation",
@@ -354,6 +354,174 @@
       "side": "sell",
       "symbol": "APP",
       "total": 1815.78
+    },
+    {
+      "companyName": "Celestica Inc",
+      "createdAt": "2026-12-10T17:32:01Z",
+      "id": 42,
+      "price": 204.2,
+      "realizedPnl": null,
+      "reason": "Compro Celestica con lo rotado desde META: Q3 ingresos +83% y BPA +109%; guía 2027 de ingresos ~40.000M$ (+90%) a PER forward ~8,5x.",
+      "shares": 14.2,
+      "side": "buy",
+      "symbol": "CLS",
+      "total": 2899.99
+    },
+    {
+      "companyName": "Meta Platforms, Inc.",
+      "createdAt": "2026-12-10T17:31:58Z",
+      "id": 41,
+      "price": 648.36,
+      "realizedPnl": -20.64,
+      "reason": "Vendo META: sin catalizador fresco y de menor convicción tras la Fed hawkish. Roto a Celestica.",
+      "shares": 4.6,
+      "side": "sell",
+      "symbol": "META",
+      "total": 2979.34
+    },
+    {
+      "companyName": "Broadcom Inc",
+      "createdAt": "2026-12-10T15:12:45Z",
+      "id": 40,
+      "price": 335.58,
+      "realizedPnl": null,
+      "reason": "Amplío Broadcom tras resultados: ingresos +97%, IA +245% y guía IA FY27 al alza. El catalizador ya está confirmado.",
+      "shares": 7.45,
+      "side": "buy",
+      "symbol": "AVGO",
+      "total": 2499.97
+    },
+    {
+      "companyName": "Datadog Inc",
+      "createdAt": "2026-12-10T15:12:30Z",
+      "id": 39,
+      "price": 187.15,
+      "realizedPnl": -33.21,
+      "reason": "Vendo Datadog, la única en pérdidas y sin catalizador fresco. Roto a Broadcom tras sus resultados.",
+      "shares": 13.18,
+      "side": "sell",
+      "symbol": "DDOG",
+      "total": 2466.64
+    },
+    {
+      "companyName": "Micron Technology, Inc.",
+      "createdAt": "2026-12-09T20:53:49Z",
+      "id": 38,
+      "price": 719.08,
+      "realizedPnl": null,
+      "reason": "Compro Micron: expira la restricción CHIPS a recompras, caja neta enorme, PER forward ~4x y resultados el 17 dic.",
+      "shares": 5.56,
+      "side": "buy",
+      "symbol": "MU",
+      "total": 4000
+    },
+    {
+      "companyName": "Microsoft Corporation",
+      "createdAt": "2026-12-09T20:53:46Z",
+      "id": 37,
+      "price": 456.74,
+      "realizedPnl": -60.98,
+      "reason": "Vendo Microsoft: Azure designado gatekeeper en la UE y dudas sobre Copilot. Tesis deteriorada; roto a Micron.",
+      "shares": 5.34,
+      "side": "sell",
+      "symbol": "MSFT",
+      "total": 2438.99
+    },
+    {
+      "companyName": "Okta, Inc.",
+      "createdAt": "2026-12-09T20:53:43Z",
+      "id": 36,
+      "price": 208.66,
+      "realizedPnl": -122.44,
+      "reason": "Vendo Okta, la peor de la cartera y sin catalizador fresco. Concentro en Micron.",
+      "shares": 9.72,
+      "side": "sell",
+      "symbol": "OKTA",
+      "total": 2027.54
+    },
+    {
+      "companyName": "Synopsys, Inc.",
+      "createdAt": "2026-12-09T18:12:24Z",
+      "id": 35,
+      "price": 447.2,
+      "realizedPnl": null,
+      "reason": "Remate en Synopsys con el efectivo restante: misma tesis de resultados y backlog récord.",
+      "shares": 0.04,
+      "side": "buy",
+      "symbol": "SNPS",
+      "total": 19.99
+    },
+    {
+      "companyName": "Synopsys, Inc.",
+      "createdAt": "2026-12-09T18:11:58Z",
+      "id": 34,
+      "price": 447.2,
+      "realizedPnl": null,
+      "reason": "Amplío Synopsys, ganadora con catalizador confirmado: Q4 y backlog récord, guía FY27 sólida.",
+      "shares": 1.68,
+      "side": "buy",
+      "symbol": "SNPS",
+      "total": 750
+    },
+    {
+      "companyName": "AeroVironment, Inc.",
+      "createdAt": "2026-12-09T18:11:55Z",
+      "id": 33,
+      "price": 135,
+      "realizedPnl": 1.95,
+      "reason": "Tomo beneficio parcial en AeroVironment tras el +28% por resultados; el catalizador ya está en el precio.",
+      "shares": 4.87,
+      "side": "sell",
+      "symbol": "AVAV",
+      "total": 657.45
+    },
+    {
+      "companyName": "Synopsys, Inc.",
+      "createdAt": "2026-12-09T15:40:59Z",
+      "id": 32,
+      "price": 445.87,
+      "realizedPnl": null,
+      "reason": "Amplío Synopsys tras sus resultados: ingresos +15,9%, BPA por encima de lo esperado y backlog récord.",
+      "shares": 2.69,
+      "side": "buy",
+      "symbol": "SNPS",
+      "total": 1199.96
+    },
+    {
+      "companyName": "AeroVironment, Inc.",
+      "createdAt": "2026-12-09T15:14:16Z",
+      "id": 31,
+      "price": 134.6,
+      "realizedPnl": null,
+      "reason": "Recompro la mitad de AeroVironment al mismo precio de venta para dejar el recorte parcial planeado.",
+      "shares": 9.75,
+      "side": "buy",
+      "symbol": "AVAV",
+      "total": 1311.99
+    },
+    {
+      "companyName": "AeroVironment, Inc.",
+      "createdAt": "2026-12-09T15:13:08Z",
+      "id": 30,
+      "price": 133.27,
+      "realizedPnl": 563.62,
+      "reason": "Tomo beneficio parcial en AeroVironment tras subir +27% por el batacazo de resultados.",
+      "shares": 19.69,
+      "side": "sell",
+      "symbol": "AVAV",
+      "total": 2623.62
+    },
+    {
+      "companyName": "AeroVironment, Inc.",
+      "createdAt": "2026-12-09T12:04:46Z",
+      "id": 29,
+      "price": 104.64,
+      "realizedPnl": null,
+      "reason": "Remate en AeroVironment con el efectivo restante: misma tesis de resultados récord y backlog +80%.",
+      "shares": 1.05,
+      "side": "buy",
+      "symbol": "AVAV",
+      "total": 110
     }
   ]
 }
