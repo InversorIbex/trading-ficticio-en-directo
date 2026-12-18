@@ -1,21 +1,21 @@
 {
   "benchmarks": [
     {
-      "dayChangePercent": 1.12,
+      "dayChangePercent": 1.29,
       "name": "S&P 500 ETF",
-      "price": 727.18,
+      "price": 726.06,
       "symbol": "SPY"
     },
     {
-      "dayChangePercent": 1.22,
+      "dayChangePercent": 1.13,
       "name": "Nasdaq 100 ETF",
-      "price": 675.53,
+      "price": 674.95,
       "symbol": "QQQ"
     }
   ],
   "cash": 77.8,
   "currency": "USD",
-  "generatedAt": "2026-12-18T17:13:20Z",
+  "generatedAt": "2026-12-18T18:01:53Z",
   "initialCash": 20000,
   "lastCheck": {
     "action": "hold",
@@ -26,95 +26,95 @@
   "positions": [
     {
       "avgCost": 325.63,
-      "dayChangePercent": 0.9,
+      "dayChangePercent": 0.27,
       "name": "Broadcom Inc",
-      "pnl": 812.01,
-      "pnlPercent": 20.55,
-      "price": 392.56,
+      "pnl": 782.27,
+      "pnlPercent": 19.8,
+      "price": 390.12,
       "shares": 12.13,
       "symbol": "AVGO",
-      "value": 4762.95,
-      "weightPercent": 19.53
+      "value": 4732.16,
+      "weightPercent": 19.43
     },
     {
       "avgCost": 130.15,
-      "dayChangePercent": 0.68,
+      "dayChangePercent": 0.88,
       "name": "NVIDIA Corporation",
-      "pnl": 282.0,
-      "pnlPercent": 6.58,
-      "price": 138.71,
+      "pnl": 290.95,
+      "pnlPercent": 6.78,
+      "price": 138.98,
       "shares": 32.95,
       "symbol": "NVDA",
-      "value": 4570.99,
-      "weightPercent": 18.75
+      "value": 4579.39,
+      "weightPercent": 18.8
     },
     {
       "avgCost": 203.64,
-      "dayChangePercent": 1.64,
+      "dayChangePercent": 1.84,
       "name": "Celestica Inc",
-      "pnl": 661.83,
-      "pnlPercent": 19.47,
-      "price": 243.28,
+      "pnl": 670.0,
+      "pnlPercent": 19.7,
+      "price": 243.76,
       "shares": 16.7,
       "symbol": "CLS",
-      "value": 4061.8,
-      "weightPercent": 16.66
+      "value": 4070.79,
+      "weightPercent": 16.71
     },
     {
       "avgCost": 105.02,
-      "dayChangePercent": 0.53,
+      "dayChangePercent": -0.2,
       "name": "Oracle Corporation",
-      "pnl": 426.37,
-      "pnlPercent": 14.87,
-      "price": 120.64,
+      "pnl": 402.67,
+      "pnlPercent": 14.04,
+      "price": 119.77,
       "shares": 27.3,
       "symbol": "ORCL",
-      "value": 3294.01,
-      "weightPercent": 13.51
+      "value": 3269.72,
+      "weightPercent": 13.42
     },
     {
       "avgCost": 231.46,
-      "dayChangePercent": -0.67,
+      "dayChangePercent": -0.65,
       "name": "Ciena Corporation",
-      "pnl": 696.23,
-      "pnlPercent": 27.85,
-      "price": 295.92,
+      "pnl": 696.92,
+      "pnlPercent": 27.88,
+      "price": 295.99,
       "shares": 10.8,
       "symbol": "CIEN",
-      "value": 3196.23,
-      "weightPercent": 13.11
+      "value": 3196.69,
+      "weightPercent": 13.12
     },
     {
       "avgCost": 157.3,
-      "dayChangePercent": -1.14,
+      "dayChangePercent": -1.21,
       "name": "Marvell Technology, Inc.",
-      "pnl": 220.81,
-      "pnlPercent": 11.04,
-      "price": 174.67,
+      "pnl": 219.25,
+      "pnlPercent": 10.97,
+      "price": 174.55,
       "shares": 12.71,
       "symbol": "MRVL",
-      "value": 2220.81,
+      "value": 2218.53,
       "weightPercent": 9.11
     },
     {
       "avgCost": 719.08,
-      "dayChangePercent": -8.14,
+      "dayChangePercent": -7.51,
       "name": "Micron Technology, Inc.",
-      "pnl": 196.95,
-      "pnlPercent": 9.84,
-      "price": 789.85,
+      "pnl": 211.81,
+      "pnlPercent": 10.6,
+      "price": 795.27,
       "shares": 2.78,
       "symbol": "MU",
-      "value": 2197.92,
-      "weightPercent": 9.01
+      "value": 2210.85,
+      "weightPercent": 9.08
     }
   ],
-  "positionsValue": 24304.87,
-  "quotesAsOf": "2026-12-18T17:10:26Z",
+  "positionsValue": 24278.13,
+  "quotesAsOf": "2026-12-18T13:01:52.849-0500",
   "realizedPnl": 1086.46,
   "risk": {
     "cashPercent": 0.32,
-    "largestPositionPercent": 19.53,
+    "largestPositionPercent": 19.43,
     "maxDrawdownPercent": 2.44,
     "positionCount": 7,
     "weightedBeta": 1.76
@@ -158,14 +158,14 @@
     },
     {
       "day": "2026-12-18",
-      "totalValue": 24382.67
+      "totalValue": 24355.93
     }
   ],
   "startedAt": "2026-12-07T20:49:25Z",
   "tagline": "Una cuenta ficticia de 20.000 $ operada en público durante la sesión de Nueva York",
-  "totalPnl": 4382.67,
-  "totalPnlPercent": 21.91,
-  "totalValue": 24382.67,
+  "totalPnl": 4355.93,
+  "totalPnlPercent": 21.78,
+  "totalValue": 24355.93,
   "trades": [
     {
       "companyName": "NVIDIA Corporation",
