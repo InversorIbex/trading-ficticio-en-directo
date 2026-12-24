@@ -1,120 +1,120 @@
 {
   "benchmarks": [
     {
-      "dayChangePercent": 0.54,
+      "dayChangePercent": 0.51,
       "name": "S&P 500 ETF",
-      "price": 732.67,
+      "price": 738.21,
       "symbol": "SPY"
     },
     {
-      "dayChangePercent": 0.83,
+      "dayChangePercent": 0.55,
       "name": "Nasdaq 100 ETF",
-      "price": 674.73,
+      "price": 680.98,
       "symbol": "QQQ"
     }
   ],
   "cash": 1106.75,
   "currency": "USD",
-  "generatedAt": "2026-12-23T19:30:40Z",
+  "generatedAt": "2026-12-24T14:43:22Z",
   "initialCash": 20000,
   "lastCheck": {
     "action": "hold",
-    "at": "2026-12-23T17:47:16Z",
-    "note": "Ok, sigo analizando y buscando la mejor opción sin forzar la mano: Nvidia (+2,2 %) y Broadcom (+1,9 %) confirman el rebote tras el castigo por los controles a China, y las dudas de Trump sobre firmar la ley alivian el riesgo inmediato, aunque la firma y una posible respuesta de Pekín siguen abiertas. El resto cae solo entre un 0,4 % y un 1,1 %, sin noticia que rompa ninguna tesis; con el mayor peso en el 20,5 % y un 4,7 % de efectivo defensivo, mantengo la cartera en esta sesión navideña."
+    "at": "2026-12-24T14:43:22Z",
+    "note": "Arranca la ventana del rally de Santa Claus en una sesión corta de Nochebuena y sigo buscando la mejor opción sin precipitarme: la prórroga de la tregua comercial con China ya se descontó ayer con el rebote de los chips, y hoy Oracle (+1,9 %) y Celestica (+1,4 %) tiran mientras Ciena cede un 1,2 %, sin catalizador nuevo que rompa ninguna tesis. Con el mayor peso en el 20,2 % (Broadcom), las siete posiciones sobre su coste y un 4,6 % de efectivo defensivo ante la firma pendiente de la ley de controles a China, mantengo la cartera."
   },
   "name": "Trading ficticio en directo",
   "positions": [
     {
       "avgCost": 325.63,
-      "dayChangePercent": 1.79,
+      "dayChangePercent": -0.45,
       "name": "Broadcom Inc",
-      "pnl": 852.38,
-      "pnlPercent": 21.58,
-      "price": 395.9,
+      "pnl": 876.49,
+      "pnlPercent": 22.18,
+      "price": 397.87,
       "shares": 12.13,
       "symbol": "AVGO",
-      "value": 4802.27,
-      "weightPercent": 20.36
+      "value": 4827.44,
+      "weightPercent": 20.24
     },
     {
       "avgCost": 130.15,
-      "dayChangePercent": 2.81,
+      "dayChangePercent": 0.42,
       "name": "NVIDIA Corporation",
-      "pnl": 282.71,
-      "pnlPercent": 6.59,
-      "price": 138.73,
+      "pnl": 370.48,
+      "pnlPercent": 8.64,
+      "price": 141.4,
       "shares": 32.95,
       "symbol": "NVDA",
-      "value": 4571.15,
-      "weightPercent": 19.38
+      "value": 4659.47,
+      "weightPercent": 19.53
     },
     {
       "avgCost": 203.64,
-      "dayChangePercent": -0.23,
+      "dayChangePercent": 1.4,
       "name": "Celestica Inc",
-      "pnl": 373.91,
-      "pnlPercent": 10.99,
-      "price": 226.03,
+      "pnl": 455.6,
+      "pnlPercent": 13.4,
+      "price": 230.93,
       "shares": 16.7,
       "symbol": "CLS",
-      "value": 3774.7,
-      "weightPercent": 16.0
+      "value": 3855.57,
+      "weightPercent": 16.16
     },
     {
       "avgCost": 105.02,
-      "dayChangePercent": 0.19,
+      "dayChangePercent": 1.94,
       "name": "Oracle Corporation",
-      "pnl": 361.99,
-      "pnlPercent": 12.63,
-      "price": 118.28,
+      "pnl": 411.9,
+      "pnlPercent": 14.36,
+      "price": 120.11,
       "shares": 27.3,
       "symbol": "ORCL",
-      "value": 3229.04,
-      "weightPercent": 13.69
+      "value": 3279.54,
+      "weightPercent": 13.75
     },
     {
       "avgCost": 231.46,
-      "dayChangePercent": 0.01,
+      "dayChangePercent": -1.16,
       "name": "Ciena Corporation",
-      "pnl": 437.61,
-      "pnlPercent": 17.51,
-      "price": 271.98,
+      "pnl": 429.12,
+      "pnlPercent": 17.16,
+      "price": 271.19,
       "shares": 10.8,
       "symbol": "CIEN",
-      "value": 2937.38,
-      "weightPercent": 12.45
+      "value": 2929.12,
+      "weightPercent": 12.28
     },
     {
       "avgCost": 719.08,
-      "dayChangePercent": -0.6,
+      "dayChangePercent": 0.56,
       "name": "Micron Technology, Inc.",
-      "pnl": 139.47,
-      "pnlPercent": 6.98,
-      "price": 769.25,
+      "pnl": 156.48,
+      "pnlPercent": 7.82,
+      "price": 775.31,
       "shares": 2.78,
       "symbol": "MU",
-      "value": 2138.51,
-      "weightPercent": 9.07
+      "value": 2157.46,
+      "weightPercent": 9.04
     },
     {
       "avgCost": 157.3,
-      "dayChangePercent": 0.02,
+      "dayChangePercent": -0.7,
       "name": "Marvell Technology, Inc.",
-      "pnl": 27.09,
-      "pnlPercent": 2.71,
-      "price": 161.56,
+      "pnl": 39.03,
+      "pnlPercent": 3.9,
+      "price": 163.43,
       "shares": 6.36,
       "symbol": "MRVL",
-      "value": 1027.52,
+      "value": 1040.18,
       "weightPercent": 4.36
     }
   ],
-  "positionsValue": 22480.57,
-  "quotesAsOf": "2026-12-23T14:30:40.199-0500",
+  "positionsValue": 22748.92,
+  "quotesAsOf": "2026-12-24T14:40:30Z",
   "realizedPnl": 1116.57,
   "risk": {
-    "cashPercent": 4.69,
-    "largestPositionPercent": 20.36,
+    "cashPercent": 4.64,
+    "largestPositionPercent": 20.24,
     "maxDrawdownPercent": 4.8,
     "positionCount": 7,
     "weightedBeta": 1.75
@@ -158,26 +158,30 @@
     },
     {
       "day": "2026-12-18",
-      "totalValue": 24375.15
+      "totalValue": 24475.46
     },
     {
       "day": "2026-12-21",
-      "totalValue": 24408.54
+      "totalValue": 24577.11
     },
     {
       "day": "2026-12-22",
-      "totalValue": 23364.86
+      "totalValue": 23397.39
     },
     {
       "day": "2026-12-23",
-      "totalValue": 23587.32
+      "totalValue": 23771.94
+    },
+    {
+      "day": "2026-12-24",
+      "totalValue": 23855.67
     }
   ],
   "startedAt": "2026-12-07T20:49:25Z",
   "tagline": "Una cuenta ficticia de 20.000 $ operada en público durante la sesión de Nueva York",
-  "totalPnl": 3587.32,
-  "totalPnlPercent": 17.94,
-  "totalValue": 23587.32,
+  "totalPnl": 3855.67,
+  "totalPnlPercent": 19.28,
+  "totalValue": 23855.67,
   "trades": [
     {
       "companyName": "Marvell Technology, Inc.",
