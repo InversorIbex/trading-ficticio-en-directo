@@ -15,7 +15,7 @@
   ],
   "cash": 1106.75,
   "currency": "USD",
-  "generatedAt": "2026-12-24T19:27:40Z",
+  "generatedAt": "2026-12-25T19:15:06Z",
   "initialCash": 20000,
   "lastCheck": {
     "action": "hold",
@@ -110,7 +110,7 @@
     }
   ],
   "positionsValue": 22629.06,
-  "quotesAsOf": "2026-12-24T13:15:00.000-0500",
+  "quotesAsOf": "2026-12-24",
   "realizedPnl": 1116.57,
   "risk": {
     "cashPercent": 4.66,
@@ -174,6 +174,10 @@
     },
     {
       "day": "2026-12-24",
+      "totalValue": 23735.81
+    },
+    {
+      "day": "2026-12-25",
       "totalValue": 23735.81
     }
   ],
