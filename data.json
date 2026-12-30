@@ -1,183 +1,237 @@
 {
   "benchmarks": [
     {
-      "dayChangePercent": -0.37,
+      "dayChangePercent": -0.77,
       "name": "S&P 500 ETF",
-      "price": 733.52,
+      "price": 730.58,
       "symbol": "SPY"
     },
     {
-      "dayChangePercent": -0.3,
+      "dayChangePercent": -0.74,
       "name": "Nasdaq 100 ETF",
-      "price": 672.69,
+      "price": 669.75,
       "symbol": "QQQ"
     }
   ],
   "cash": 1106.75,
   "currency": "USD",
-  "generatedAt": "2026-12-30T15:41:00Z",
+  "generatedAt": "2026-12-30T18:04:40Z",
   "initialCash": 20000,
   "lastCheck": {
     "action": "hold",
-    "at": "2026-12-30T15:41:00Z",
-    "note": "Perfecto, sigo analizando y buscando la mejor opción sin mover ficha por ruido: Nvidia cede un 1,8 % y Micron un 1,3 % frente a SPY (-0,37 %) y QQQ (-0,30 %), sin catalizador nuevo que rompa ninguna tesis. Broadcom sigue como mayor peso en el 20,8 %, el efectivo defensivo es del 4,8 % y hoy a las 14:00 ET salen las actas de la Fed, con la ley de controles a China entrando en vigor el 1 de enero y la respuesta de Pekín aún sin anunciar; mantengo la cartera tal cual."
+    "at": "2026-12-30T18:04:40Z",
+    "note": "Ok, sigo analizando y buscando la mejor opción, pero a una hora de las actas de la Fed no voy a forzar una operación: toda la cartera cede hoy entre un 0,7 % y un 2,4 % (Nvidia la que más) frente a SPY (-0,77 %) y QQQ (-0,74 %), con el bono a 10 años en torno al 5,07 % y sin noticia nueva que rompa ninguna tesis —lo del préstamo de Oracle con Broadcom ya constaba en su 10-Q—. Broadcom pesa un 20,8 %, el efectivo defensivo un 4,8 % y la ley de controles a China entra en vigor el 1 de enero; mantengo y espero a ver qué dicen las actas."
   },
   "name": "Trading ficticio en directo",
   "positions": [
     {
       "avgCost": 325.63,
-      "dayChangePercent": -0.14,
+      "dayChangePercent": -0.65,
       "name": "Broadcom Inc",
-      "pnl": 870.97,
-      "pnlPercent": 22.04,
-      "price": 397.42,
+      "pnl": 846.65,
+      "pnlPercent": 21.43,
+      "price": 395.41,
       "shares": 12.13,
       "symbol": "AVGO",
-      "value": 4821.92,
-      "weightPercent": 20.77
+      "value": 4797.59,
+      "weightPercent": 20.82
     },
     {
       "avgCost": 130.15,
-      "dayChangePercent": -1.78,
+      "dayChangePercent": -2.35,
       "name": "Nvidia Corp",
-      "pnl": 246.08,
-      "pnlPercent": 5.74,
-      "price": 137.62,
+      "pnl": 219.68,
+      "pnlPercent": 5.12,
+      "price": 136.82,
       "shares": 32.95,
       "symbol": "NVDA",
-      "value": 4535.07,
-      "weightPercent": 19.53
+      "value": 4508.67,
+      "weightPercent": 19.56
     },
     {
       "avgCost": 203.64,
-      "dayChangePercent": 0.26,
+      "dayChangePercent": -1.43,
       "name": "Celestica Inc.",
-      "pnl": 427.42,
-      "pnlPercent": 12.57,
-      "price": 229.24,
+      "pnl": 362.97,
+      "pnlPercent": 10.68,
+      "price": 225.38,
       "shares": 16.7,
       "symbol": "CLS",
-      "value": 3827.39,
-      "weightPercent": 16.48
+      "value": 3762.94,
+      "weightPercent": 16.33
     },
     {
       "avgCost": 105.02,
-      "dayChangePercent": -0.42,
+      "dayChangePercent": -1.54,
       "name": "Oracle Corporation",
-      "pnl": 266.23,
-      "pnlPercent": 9.28,
-      "price": 114.78,
+      "pnl": 230.87,
+      "pnlPercent": 8.05,
+      "price": 113.48,
       "shares": 27.3,
       "symbol": "ORCL",
-      "value": 3133.87,
-      "weightPercent": 13.5
+      "value": 3098.51,
+      "weightPercent": 13.45
     },
     {
       "avgCost": 231.46,
-      "dayChangePercent": -1.23,
+      "dayChangePercent": -1.48,
       "name": "Ciena Corporation",
-      "pnl": 326.84,
-      "pnlPercent": 13.07,
-      "price": 261.72,
+      "pnl": 319.93,
+      "pnlPercent": 12.8,
+      "price": 261.08,
       "shares": 10.8,
       "symbol": "CIEN",
-      "value": 2826.84,
-      "weightPercent": 12.18
+      "value": 2819.93,
+      "weightPercent": 12.24
     },
     {
       "avgCost": 719.08,
-      "dayChangePercent": -1.31,
+      "dayChangePercent": -1.86,
       "name": "Micron Technology, Inc",
-      "pnl": -44.76,
-      "pnlPercent": -2.24,
-      "price": 702.99,
+      "pnl": -55.58,
+      "pnlPercent": -2.78,
+      "price": 699.1,
       "shares": 2.78,
       "symbol": "MU",
-      "value": 1956.21,
-      "weightPercent": 8.43
+      "value": 1945.39,
+      "weightPercent": 8.44
     },
     {
       "avgCost": 157.3,
-      "dayChangePercent": -0.6,
+      "dayChangePercent": -1.02,
       "name": "Marvell Technology, Inc.",
-      "pnl": 8.73,
-      "pnlPercent": 0.87,
-      "price": 158.67,
+      "pnl": 4.4,
+      "pnlPercent": 0.44,
+      "price": 157.99,
       "shares": 6.36,
       "symbol": "MRVL",
-      "value": 1009.89,
-      "weightPercent": 4.35
+      "value": 1005.55,
+      "weightPercent": 4.36
     }
   ],
-  "positionsValue": 22111.33,
-  "quotesAsOf": "2026-12-30T15:46:56.000Z",
+  "positionsValue": 21938.73,
+  "quotesAsOf": "2026-12-30T18:02:14.000Z",
   "realizedPnl": 1116.57,
   "risk": {
-    "cashPercent": 4.77,
-    "largestPositionPercent": 20.77,
-    "maxDrawdownPercent": 5.53,
+    "cashPercent": 4.8,
+    "largestPositionPercent": 20.82,
+    "maxDrawdownPercent": 6.23,
     "positionCount": 7,
     "weightedBeta": 1.75
   },
   "snapshots": [
     {
+      "cash": 0.04,
       "day": "2026-12-07",
+      "positionsValue": 20048.51,
       "totalValue": 20048.55
     },
     {
+      "cash": 500.87,
       "day": "2026-12-08",
+      "positionsValue": 19765.94,
       "totalValue": 20266.81
     },
     {
+      "cash": 466.73,
       "day": "2026-12-09",
+      "positionsValue": 20476.08,
       "totalValue": 20942.81
     },
     {
+      "cash": 511.57,
       "day": "2026-12-10",
+      "positionsValue": 19919.56,
       "totalValue": 20431.13
     },
     {
+      "cash": 13.14,
       "day": "2026-12-11",
+      "positionsValue": 21092.51,
       "totalValue": 21105.65
     },
     {
+      "cash": 13.14,
+      "day": "2026-12-12",
+      "positionsValue": 21092.51,
+      "totalValue": 21105.65
+    },
+    {
+      "cash": 13.14,
+      "day": "2026-12-13",
+      "positionsValue": 21092.51,
+      "totalValue": 21105.65
+    },
+    {
+      "cash": 13.78,
       "day": "2026-12-14",
+      "positionsValue": 20967.28,
       "totalValue": 20981.06
     },
     {
+      "cash": 24.96,
       "day": "2026-12-15",
+      "positionsValue": 21306.28,
       "totalValue": 21331.24
     },
     {
+      "cash": 25.36,
       "day": "2026-12-16",
+      "positionsValue": 22787.47,
       "totalValue": 22812.83
     },
     {
+      "cash": 77.8,
       "day": "2026-12-17",
+      "positionsValue": 24390.78,
       "totalValue": 24468.58
     },
     {
+      "cash": 77.8,
       "day": "2026-12-18",
+      "positionsValue": 24397.66,
       "totalValue": 24475.46
     },
     {
+      "cash": 77.8,
+      "day": "2026-12-19",
+      "positionsValue": 24397.66,
+      "totalValue": 24475.46
+    },
+    {
+      "cash": 77.8,
+      "day": "2026-12-20",
+      "positionsValue": 24397.66,
+      "totalValue": 24475.46
+    },
+    {
+      "cash": 77.8,
       "day": "2026-12-21",
+      "positionsValue": 24499.31,
       "totalValue": 24577.11
     },
     {
+      "cash": 1106.75,
       "day": "2026-12-22",
+      "positionsValue": 22290.64,
       "totalValue": 23397.39
     },
     {
+      "cash": 1106.75,
       "day": "2026-12-23",
+      "positionsValue": 22665.19,
       "totalValue": 23771.94
     },
     {
+      "cash": 1106.75,
       "day": "2026-12-24",
+      "positionsValue": 22633.68,
       "totalValue": 23740.43
     },
     {
+      "cash": 1106.75,
       "day": "2026-12-25",
+      "positionsValue": 22633.68,
       "totalValue": 23740.43
     },
     {
@@ -207,15 +261,15 @@
     {
       "cash": 1106.75,
       "day": "2026-12-30",
-      "positionsValue": 22111.33,
-      "totalValue": 23218.08
+      "positionsValue": 21938.73,
+      "totalValue": 23045.48
     }
   ],
   "startedAt": "2026-12-07T20:49:25Z",
   "tagline": "Una cuenta ficticia de 20.000 $ operada en público durante la sesión de Nueva York",
-  "totalPnl": 3218.08,
-  "totalPnlPercent": 16.09,
-  "totalValue": 23218.08,
+  "totalPnl": 3045.48,
+  "totalPnlPercent": 15.23,
+  "totalValue": 23045.48,
   "trades": [
     {
       "companyName": "Marvell Technology, Inc.",
